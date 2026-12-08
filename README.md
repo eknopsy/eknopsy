@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./eknopsylogo.png" width="100%">
-</p>
-
  <p align="center">
   <img src="./eknopsylogo.png" width="100%" />
 </p>
@@ -27,4 +23,4 @@ Studying Java and exploring process automation with Microsoft Power Platform.
 
 **InjetFlow**
 
-A small automation project for recording industrial production data using Forms and Power Automate.
+A small automation project for recording industrial production data using Forms and Power Automate.****
