@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="./eknopsybanner.png" width="100%" />
+  <img src="./eknopsybanner.jpg" width="100%" />
 </p>
 
 ### Eduardo
