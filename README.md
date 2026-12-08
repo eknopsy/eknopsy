@@ -1,27 +1,12 @@
  <p align="center">
-  <img src="./eknopsylogo.png" width="100%" />
+  <img src="./eknopsybanner.png" width="100%" />
 </p>
 
-<h2 align="center">Eduardo</h2>
+### Eduardo
 
-<p align="center">
-  Computer Science student · Brazil
-</p>
+Computer Science student based in Brazil. Currently learning **Java** and exploring process automation with **Microsoft Power Automate**.
 
----
+#### Featured Project
 
-### What I'm up to
-
-Currently studying Java and experimenting with process automation.
-
-### Technologies
-
-- Java
-- Microsoft Power Automate
-
-### Selected project
-
-**InjetFlow**
-
-An automation project for industrial production records, built with Microsoft Forms and Power Automate.
+**InjetFlow** — An industrial production tracking project built with **Microsoft Forms** and **Power Automate**, designed to digitize production records and centralize shop-floor data.
 
