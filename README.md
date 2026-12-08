@@ -10,17 +10,18 @@
 
 ---
 
-### Currently
+### What I'm up to
 
-Studying Java and exploring process automation with Microsoft Power Platform.
+Currently studying Java and experimenting with process automation.
 
-### Tech
+### Technologies
 
 - Java
-- Power Automate
+- Microsoft Power Automate
 
-### Projects
+### Selected project
 
 **InjetFlow**
 
-A small automation project for recording industrial production data using Forms and Power Automate.****
+An automation project for industrial production records, built with Microsoft Forms and Power Automate.
+
